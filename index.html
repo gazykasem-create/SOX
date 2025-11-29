@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MK Global Venture - Global Education Opportunities</title>
+    <link rel="icon" type="image/x-icon" href="/static/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.globe.min.js"></script>
+    <script type="module" src="data/university-programs.js"></script>
+    <script type="module" src="js/university-display.js"></script>
+</head>
+<body class="bg-gradient-to-br from-blue-50 to-indigo-100 min-h-screen">
+    <custom-navbar></custom-navbar>
+    
+    <!-- Hero Section -->
+    <section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden">
+        <div id="vanta-bg" class="absolute inset-0 z-0"></div>
+        <div class="relative z-10 text-center text-white px-4 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
+                MK Global Venture
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 text-gray-700">
+                Your Gateway to Global Education Across 15+ Countries
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#countries" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105">
+                    Explore Countries
+                </a>
+                <a href="#services" class="bg-white hover:bg-gray-100 text-blue-600 px-8 py-3 rounded-lg font-semibold transition duration-300 transform hover:scale-105">
+                    Our Services
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Our Services</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-gradient-to-br from-blue-50 to-indigo-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <i data-feather="book" class="w-12 h-12 text-blue-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4 text-gray-800">Student Visa Assistance</h3>
+                    <p class="text-gray-600">Comprehensive support for student visas across 15+ countries with 200+ university partnerships.</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-50 to-teal-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <i data-feather="briefcase" class="w-12 h-12 text-green-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4 text-gray-800">Skill Pass Work Visa</h3>
+                    <p class="text-gray-600">Specialized Malta work visa services for skilled professionals seeking European opportunities.</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-50 to-pink-100 p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300">
+                    <i data-feather="users" class="w-12 h-12 text-purple-600 mb-4"></i>
+                    <h3 class="text-xl font-bold mb-4 text-gray-800">Career Guidance</h3>
+                    <p class="text-gray-600">Personalized career counseling and university selection based on your goals and qualifications.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countries Section -->
+    <section id="countries" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-12 text-gray-800">Study Destinations</h2>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-12">
+                <button class="country-filter bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition duration-300" data-country="all">
+                    All Countries
+                </button>
+                <button class="country-filter bg-white text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-100 transition duration-300" data-country="asia">
+                    Asia Pacific
+                </button>
+                <button class="country-filter bg-white text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-100 transition duration-300" data-country="europe">
+                    Europe
+                </button>
+                <button class="country-filter bg-white text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-100 transition duration-300" data-country="north-america">
+                    North America
+                </button>
+                <button class="country-filter bg-white text-gray-700 px-4 py-2 rounded-lg hover:bg-gray-100 transition duration-300" data-country="oceania">
+                    Oceania
+                </button>
+            </div>
+            <div id="countries-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Countries will be loaded dynamically -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Malta Special Section -->
+    <section id="malta-special" class="py-20 bg-gradient-to-r from-yellow-400 via-yellow-300 to-yellow-200">
+        <div class="container mx-auto px-4">
+            <div class="bg-white rounded-2xl shadow-2xl p-8 max-w-4xl mx-auto">
+                <div class="flex items-center mb-6">
+                    <img src="http://static.photos/travel/1200x630/1" alt="Malta" class="w-16 h-16 rounded-full mr-4">
+                    <h2 class="text-3xl font-bold text-gray-800">Malta Skill Pass Program</h2>
+                </div>
+                <p class="text-lg text-gray-600 mb-6">
+                    Exclusive work visa opportunities in Malta for skilled professionals. Fast-track your European career with our specialized Skill Pass assistance.
+                </p>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-blue-50 p-6 rounded-lg">
+                        <h4 class="font-bold text-blue-600 mb-2">Benefits</h4>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• EU work permit for 1+ years</li>
+                            <li>• Family reunification options</li>
+                            <li>• Path to permanent residency</li>
+                            <li>• English-speaking environment</li>
+                        </ul>
+                    </div>
+                    <div class="bg-green-50 p-6 rounded-lg">
+                        <h4 class="font-bold text-green-600 mb-2">Eligibility</h4>
+                        <ul class="text-gray-600 space-y-2">
+                            <li>• Relevant qualifications/experience</li>
+                            <li>• Job offer from Maltese employer</li>
+                            <li>• Minimum salary requirements</li>
+                            <li>• Clean criminal record</li>
+                        </ul>
+                    </div>
+                </div>
+                <a href="malta.html" class="inline-block bg-yellow-500 hover:bg-yellow-600 text-white px-6 py-3 rounded-lg font-semibold mt-6 transition duration-300">
+                    Learn More About Malta
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Universities Section -->
+    <section id="universities" class="py-16">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-8">Our Partner Universities</h2>
+            
+            <!-- Region Filters -->
+            <div class="flex justify-center gap-4 mb-8">
+                <button class="region-filter active" data-region="all">All Regions</button>
+                <button class="region-filter" data-region="asia">Asia</button>
+                <button class="region-filter" data-region="europe">Europe</button>
+                <button class="region-filter" data-region="north-america">North America</button>
+            </div>
+            
+            <!-- Universities Container -->
+            <div id="universities-container" class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Universities will be displayed here -->
+            </div>
+        </div>
+    </section>
+
+    <custom-footer></custom-footer>
+
+    <script src="components/navbar.js"></script>
+    <script src="components/footer.js"></script>
+    <script src="script.js"></script>
+    <script>
+        feather.replace();
+        // Initialize Vanta.js globe
+        VANTA.GLOBE({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x3b82f6,
+            backgroundColor: 0xffffff
+        });
+    </script>
+<script src="https://deepsite.hf.co/deepsite-badge.js"></script>
+</body>
+</html>
